@@ -36,7 +36,7 @@ dependencies:
   cupertino_icons: ^2.0.0
   
   # HTTP client for API requests
-  http: ^1.6.0
+  http: ^1.7.0
   
   # Secure storage for credentials
   flutter_secure_storage: ^11.2.0
